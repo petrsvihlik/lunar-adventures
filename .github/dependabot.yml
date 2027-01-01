@@ -8,6 +8,9 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # Lets a freshly published (possibly compromised) version age a week before it is proposed.
+    cooldown:
+      default-days: 7
     groups:
       github-actions:
         patterns:
